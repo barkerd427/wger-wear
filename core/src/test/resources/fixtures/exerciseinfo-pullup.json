@@ -1,0 +1,105 @@
+{
+ "id": 475,
+ "uuid": "8e420408-0682-4ab6-89f5-2681e54c7ce0",
+ "created": "2023-08-06T04:17:17.422000-04:00",
+ "last_update": "2024-01-17T05:32:20.243000-05:00",
+ "last_update_global": "2026-04-13T14:58:28.311000-04:00",
+ "category": {
+  "id": 12,
+  "name": "Back"
+ },
+ "muscles": [
+  {
+   "id": 12,
+   "name": "Latissimus dorsi",
+   "name_en": "Lats",
+   "is_front": false,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-12.6a5de7a0e373.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-12.974a8c6def63.svg"
+  }
+ ],
+ "muscles_secondary": [
+  {
+   "id": 2,
+   "name": "Anterior deltoid",
+   "name_en": "Shoulders",
+   "is_front": true,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-2.e1e1205a3202.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-2.74ea636ad97b.svg"
+  },
+  {
+   "id": 1,
+   "name": "Biceps brachii",
+   "name_en": "Biceps",
+   "is_front": true,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-1.8790f8a0b3b9.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-1.e08c58a194b9.svg"
+  },
+  {
+   "id": 9,
+   "name": "Trapezius",
+   "name_en": "",
+   "is_front": false,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-9.b491050a7108.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-9.be1b5e41906b.svg"
+  }
+ ],
+ "equipment": [
+  {
+   "id": 6,
+   "name": "Pull-up bar"
+  }
+ ],
+ "license": {
+  "id": 1,
+  "full_name": " Creative Commons Attribution Share Alike 3",
+  "short_name": "CC-BY-SA 3",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+ },
+ "license_author": "scrubbed",
+ "images": [],
+ "translations": [
+  {
+   "id": 107,
+   "uuid": "7ce6b090-5099-4cd0-83ae-1a02725c868b",
+   "name": "Pull-ups",
+   "exercise": 475,
+   "description": "<p>Grab the pull up bar with a wide grip, the body is hanging freely. Keep your chest out and pull yourself up till your chin reaches the bar or it touches your neck, if you want to pull behind you. Go with a slow and controlled movement down, always keeping the chest out.</p>\n",
+   "description_source": "Grab the pull up bar with a wide grip, the body is hanging freely. Keep your chest out and pull yourself up till your chin reaches the bar or it touches your neck, if you want to pull behind you. Go with a slow and controlled movement down, always keeping the chest out.",
+   "created": "2023-08-06T04:17:17.349000-04:00",
+   "language": 2,
+   "aliases": [],
+   "notes": [
+    {
+     "id": 379,
+     "uuid": "ca41d23c-2d53-477e-a672-7f45a6810312",
+     "translation": 107,
+     "comment": "Keep your head up"
+    },
+    {
+     "id": 380,
+     "uuid": "75ccc607-8a36-4022-958e-01dc86ccfa95",
+     "translation": 107,
+     "comment": "Keep your chest out"
+    },
+    {
+     "id": 381,
+     "uuid": "577d31f2-2f08-4881-b12a-7918db1bb673",
+     "translation": 107,
+     "comment": "The elbows always point back, don't let them open sidewards"
+    }
+   ],
+   "license": 1,
+   "license_title": "",
+   "license_object_url": "",
+   "license_author": "scrubbed",
+   "license_author_url": "scrubbed",
+   "license_derivative_source_url": "",
+   "author_history": []
+  }
+ ],
+ "variation_group": "1f843823-2819-42d3-b476-0c01906b3de2",
+ "videos": [],
+ "author_history": [],
+ "total_authors_history": []
+}

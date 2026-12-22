@@ -1,0 +1,61 @@
+{
+ "id": 1698,
+ "uuid": "6ce25688-ae91-4dc7-9b17-0b66a47151fa",
+ "created": "2025-11-01T19:31:47.940000-04:00",
+ "last_update": "2025-11-01T19:31:47.940000-04:00",
+ "last_update_global": "2026-04-13T14:58:26.076000-04:00",
+ "category": {
+  "id": 12,
+  "name": "Back"
+ },
+ "muscles": [
+  {
+   "id": 12,
+   "name": "Latissimus dorsi",
+   "name_en": "Lats",
+   "is_front": false,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-12.6a5de7a0e373.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-12.974a8c6def63.svg"
+  }
+ ],
+ "muscles_secondary": [],
+ "equipment": [
+  {
+   "id": 1,
+   "name": "Barbell"
+  }
+ ],
+ "license": {
+  "id": 2,
+  "full_name": "Creative Commons Attribution Share Alike 4",
+  "short_name": "CC-BY-SA 4",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+ },
+ "license_author": "scrubbed",
+ "images": [],
+ "translations": [
+  {
+   "id": 2817,
+   "uuid": "7bf3506d-37d8-457c-8f35-cfbd1afdca53",
+   "name": "Barbell Row (Overhand)",
+   "exercise": 1698,
+   "description": "<strong>Execution</strong>\n<ol>\n<li>\n<p><strong>Starting position:</strong></p>\n<ul>\n<li>Hold the barbell with arms fully extended toward the floor.</li>\n<li>Maintain tension in your lats and back muscles.</li>\n</ul>\n</li>\n</ol>\n",
+   "description_source": "### **Execution**\n\n1. **Starting position:**\n\n   * Hold the barbell with arms fully extended toward the floor.\n   * Maintain tension in your lats and back muscles.",
+   "created": "2025-11-01T19:31:47.987000-04:00",
+   "language": 2,
+   "aliases": [],
+   "notes": [],
+   "license": 2,
+   "license_title": "",
+   "license_object_url": "",
+   "license_author": "scrubbed",
+   "license_author_url": "scrubbed",
+   "license_derivative_source_url": "",
+   "author_history": []
+  }
+ ],
+ "variation_group": null,
+ "videos": [],
+ "author_history": [],
+ "total_authors_history": []
+}

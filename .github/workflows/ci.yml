@@ -1,0 +1,17 @@
+# INERT: manual dispatch only. Kept for the later public push; nothing here runs on push or PR.
+name: ci
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+      - run: ./gradlew -p build-logic test
+      - run: ./gradlew :core:test :watch:testDebugUnitTest :watch:lintDebug :watch:assembleDebug

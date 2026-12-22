@@ -1,12 +1,6 @@
 pluginManagement {
     repositories {
-        google {
-            content {
-                includeGroupByRegex("com\\.android.*")
-                includeGroupByRegex("com\\.google.*")
-                includeGroupByRegex("androidx.*")
-            }
-        }
+        google()
         mavenCentral()
         gradlePluginPortal()
     }
@@ -18,7 +12,7 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-
-rootProject.name = "wger-wearOS"
-include(":mobile")
-include(":wear")
+// build-logic provides HrGate to watch/build.gradle.kts via the buildscript classpath.
+includeBuild("build-logic")
+rootProject.name = "wger-wear"
+include(":core", ":watch")

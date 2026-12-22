@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Talk-test copy, compiled in. Verbatim from family-assistant tests/fixtures/watch_copy.json
+  (assistant/watch_copy.py); TalkCopyParityTest fails on any difference. Never reword it here.
+-->
+<resources>
+    <string name="talk_safety" translatable="false">Stop now and rest. If you have chest pain, fainting, severe shortness of breath or stroke signs, call 911. When you feel well again, !calibrate starts a new test.</string>
+    <integer name="talk_stage_minutes">3</integer>
+    <integer name="talk_max_stages">8</integer>
+</resources>

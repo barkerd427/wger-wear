@@ -1,0 +1,272 @@
+[
+ {
+  "iteration": 1,
+  "date": "2026-10-26",
+  "label": null,
+  "day": {
+   "id": 15,
+   "routine": 4,
+   "order": 1,
+   "name": "Bare day",
+   "description": "",
+   "is_rest": false,
+   "need_logs_to_advance": false,
+   "type": "custom",
+   "config": null
+  },
+  "slots": [
+   {
+    "comment": "",
+    "is_superset": false,
+    "exercises": [
+     615
+    ],
+    "sets": [
+     {
+      "slot_entry_id": 15,
+      "exercise": 615,
+      "sets": 1,
+      "max_sets": null,
+      "weight": null,
+      "max_weight": null,
+      "weight_unit": null,
+      "weight_rounding": null,
+      "repetitions": null,
+      "max_repetitions": null,
+      "repetitions_unit": null,
+      "repetitions_rounding": null,
+      "rir": null,
+      "max_rir": null,
+      "rpe": null,
+      "rest": null,
+      "max_rest": null,
+      "type": "normal",
+      "text_repr": "",
+      "comment": ""
+     },
+     {
+      "slot_entry_id": 15,
+      "exercise": 615,
+      "sets": 1,
+      "max_sets": null,
+      "weight": null,
+      "max_weight": null,
+      "weight_unit": null,
+      "weight_rounding": null,
+      "repetitions": null,
+      "max_repetitions": null,
+      "repetitions_unit": null,
+      "repetitions_rounding": null,
+      "rir": null,
+      "max_rir": null,
+      "rpe": null,
+      "rest": null,
+      "max_rest": null,
+      "type": "normal",
+      "text_repr": "",
+      "comment": ""
+     },
+     {
+      "slot_entry_id": 15,
+      "exercise": 615,
+      "sets": 1,
+      "max_sets": null,
+      "weight": null,
+      "max_weight": null,
+      "weight_unit": null,
+      "weight_rounding": null,
+      "repetitions": null,
+      "max_repetitions": null,
+      "repetitions_unit": null,
+      "repetitions_rounding": null,
+      "rir": null,
+      "max_rir": null,
+      "rpe": null,
+      "rest": null,
+      "max_rest": null,
+      "type": "normal",
+      "text_repr": "",
+      "comment": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iteration": 1,
+  "date": "2026-10-27",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 1,
+  "date": "2026-10-28",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 1,
+  "date": "2026-10-29",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 1,
+  "date": "2026-10-30",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 1,
+  "date": "2026-10-31",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 1,
+  "date": "2026-11-01",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 2,
+  "date": "2026-11-02",
+  "label": null,
+  "day": {
+   "id": 15,
+   "routine": 4,
+   "order": 1,
+   "name": "Bare day",
+   "description": "",
+   "is_rest": false,
+   "need_logs_to_advance": false,
+   "type": "custom",
+   "config": null
+  },
+  "slots": [
+   {
+    "comment": "",
+    "is_superset": false,
+    "exercises": [
+     615
+    ],
+    "sets": [
+     {
+      "slot_entry_id": 15,
+      "exercise": 615,
+      "sets": 1,
+      "max_sets": null,
+      "weight": null,
+      "max_weight": null,
+      "weight_unit": null,
+      "weight_rounding": null,
+      "repetitions": null,
+      "max_repetitions": null,
+      "repetitions_unit": null,
+      "repetitions_rounding": null,
+      "rir": null,
+      "max_rir": null,
+      "rpe": null,
+      "rest": null,
+      "max_rest": null,
+      "type": "normal",
+      "text_repr": "",
+      "comment": ""
+     },
+     {
+      "slot_entry_id": 15,
+      "exercise": 615,
+      "sets": 1,
+      "max_sets": null,
+      "weight": null,
+      "max_weight": null,
+      "weight_unit": null,
+      "weight_rounding": null,
+      "repetitions": null,
+      "max_repetitions": null,
+      "repetitions_unit": null,
+      "repetitions_rounding": null,
+      "rir": null,
+      "max_rir": null,
+      "rpe": null,
+      "rest": null,
+      "max_rest": null,
+      "type": "normal",
+      "text_repr": "",
+      "comment": ""
+     },
+     {
+      "slot_entry_id": 15,
+      "exercise": 615,
+      "sets": 1,
+      "max_sets": null,
+      "weight": null,
+      "max_weight": null,
+      "weight_unit": null,
+      "weight_rounding": null,
+      "repetitions": null,
+      "max_repetitions": null,
+      "repetitions_unit": null,
+      "repetitions_rounding": null,
+      "rir": null,
+      "max_rir": null,
+      "rpe": null,
+      "rest": null,
+      "max_rest": null,
+      "type": "normal",
+      "text_repr": "",
+      "comment": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iteration": 2,
+  "date": "2026-11-03",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 2,
+  "date": "2026-11-04",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 2,
+  "date": "2026-11-05",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 2,
+  "date": "2026-11-06",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 2,
+  "date": "2026-11-07",
+  "label": null,
+  "day": null,
+  "slots": []
+ },
+ {
+  "iteration": 2,
+  "date": "2026-11-08",
+  "label": null,
+  "day": null,
+  "slots": []
+ }
+]

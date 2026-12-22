@@ -1,0 +1,9 @@
+{
+  "start_check_question": "Before you start: any chest, back, belly or side pain, dizziness, unusual shortness of breath, a racing or irregular heartbeat, fainting, or signs of a stroke (face drooping, arm weakness, trouble speaking) right now?",
+  "stop_text": "Stop — don't train today. If it is sudden or severe, or you have chest or back pain, fainted, or have stroke signs, call 911 now. Otherwise, contact your doctor.",
+  "stop_text_kid": "Stop — don't train today. If it is sudden or severe, or you have chest or back pain, fainted, or have stroke signs, call 911 now. Otherwise, contact your doctor. Tell a parent now.",
+  "stop_screen_note": "Your coach is told automatically when the watch syncs.",
+  "talk_safety": "Stop now and rest. If you have chest pain, fainting, severe shortness of breath or stroke signs, call 911. When you feel well again, !calibrate starts a new test.",
+  "talk_stage_minutes": 3,
+  "talk_max_stages": 8
+}

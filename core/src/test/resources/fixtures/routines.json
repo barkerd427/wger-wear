@@ -1,0 +1,51 @@
+{
+ "count": 4,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "id": 4,
+   "name": "Bare",
+   "description": "no marker here",
+   "created": "2026-10-26T02:34:51.105784-04:00",
+   "start": "2026-10-26",
+   "end": "2026-11-08",
+   "fit_in_week": true,
+   "is_template": false,
+   "is_public": false
+  },
+  {
+   "id": 3,
+   "name": "Coach week lb",
+   "description": "[coach-plan:7] [coach-watch rir_min=2 check=1]\nPlanned by the coach. Check HR first.",
+   "created": "2026-10-26T02:34:38.716482-04:00",
+   "start": "2026-10-26",
+   "end": "2026-11-08",
+   "fit_in_week": false,
+   "is_template": false,
+   "is_public": false
+  },
+  {
+   "id": 2,
+   "name": "Coach week kg",
+   "description": "[coach-plan:7] [coach-watch rir_min=2 check=1]\nPlanned by the coach. Check HR first.",
+   "created": "2026-10-26T02:34:35.090470-04:00",
+   "start": "2026-10-26",
+   "end": "2026-11-08",
+   "fit_in_week": false,
+   "is_template": false,
+   "is_public": false
+  },
+  {
+   "id": 1,
+   "name": "t4probe",
+   "description": "",
+   "created": "2026-10-26T02:28:13.891163-04:00",
+   "start": "2026-10-26",
+   "end": "2026-11-25",
+   "fit_in_week": false,
+   "is_template": false,
+   "is_public": false
+  }
+ ]
+}

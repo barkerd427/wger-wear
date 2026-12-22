@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The talk-test recording mode (decision 13). The chat runs the protocol; the watch records heart rate,
+  shows a stage clock and a Stop. The watch asks nothing and never encourages pushing on
+  (RecordHrCopyTest scans every string for that). The Stop screen's text is talk_safety (talk.xml).
+-->
+<resources>
+    <string name="record_menu">Record heart rate (talk test)</string>
+    <string name="record_title">Talk test</string>
+    <string name="record_answer_in_chat">Answer the assistant in chat after each stage</string>
+    <string name="record_stage">Stage %1$d · %2$s</string>
+    <string name="record_stop">Stop</string>
+    <string name="record_still">Still recording?</string>
+    <string name="record_continue">Continue</string>
+    <string name="record_close">Close</string>
+    <string name="record_busy">A workout is running: finish it first</string>
+    <string name="record_ongoing">Recording heart rate</string>
+    <string name="record_signed_out">Sign in first</string>
+    <string name="record_ended">Signed out: the recording ended</string>
+    <string name="record_idle_text">No answer in 5 minutes ends the recording.</string>
+</resources>

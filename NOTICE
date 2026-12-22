@@ -1,0 +1,30 @@
+wger Wear
+Copyright (C) 2026 barkerd427. Licensed under the GNU Affero General Public License v3.0 (see LICENSE).
+
+This project is not affiliated with or endorsed by the wger project.
+
+Third-party origins
+
+1. Alvarinto/wger-wearOS-integration (Apache License 2.0)
+   https://github.com/Alvarinto/wger-wearOS-integration
+   This repository was forked from that project (audited at upstream commit 80ef95a, merge of PR #5).
+   The Wear-specific patterns it demonstrated (foreground health service with OngoingActivity, Data
+   Layer urgency/retry lessons, Robolectric and MockEngine test setup) informed this rewrite. The
+   original code has been removed from this tree; its history remains in the branches of this
+   repository. Apache-2.0 permits reuse within an AGPL-3.0 work; the Apache-2.0 notice for that
+   material is preserved here.
+
+2. wger-project/flutter (GNU Affero General Public License v3.0)
+   https://github.com/wger-project/flutter
+   core/src/main/kotlin/io/github/barkerd427/wgerwear/core/sync/WgerConnector.kt is a Kotlin port of
+   lib/powersync/connector.dart, and core/.../sync/WgerSchema.kt copies column names from
+   lib/database/powersync/tables/routines.dart. Both are AGPL-3.0, as is this project.
+
+Launcher icon
+
+   The launcher icon (watch/src/main/res/drawable/ic_launcher_*.xml) is an original work by this
+   project, licensed AGPL-3.0 with the rest of the tree. It deliberately does not reuse the wger
+   logo: the wger barbell artwork is credited upstream to a third-party Noun Project image
+   (wger/core/static/images/logos/SOURCES) with no separate logo or trademark terms stated, so its
+   reuse rights are unclear. A barbell inside an amber watch-face ring marks this as an unofficial
+   watch companion.

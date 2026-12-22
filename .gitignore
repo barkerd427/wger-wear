@@ -47,5 +47,15 @@ render.experimental.xml
 .DS_Store
 Thumbs.db
 
-# Claude Code (configuración personal)
+# Claude Code (personal configuration)
 .claude/
+
+# Local secrets
+local.properties
+*.jks
+*.p12
+.env
+.env.*
+!.env.example
+!.env.*.example
+.superpowers/

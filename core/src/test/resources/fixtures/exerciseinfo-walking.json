@@ -1,0 +1,109 @@
+{
+ "id": 1104,
+ "uuid": "2e00d8e5-19a2-42ad-a954-f06a56f56561",
+ "created": "2023-08-06T04:17:17.422000-04:00",
+ "last_update": "2024-01-17T05:39:50.446000-05:00",
+ "last_update_global": "2026-04-13T14:58:27.831000-04:00",
+ "category": {
+  "id": 15,
+  "name": "Cardio"
+ },
+ "muscles": [
+  {
+   "id": 11,
+   "name": "Biceps femoris",
+   "name_en": "Hamstrings",
+   "is_front": false,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-11.54ef31755917.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-11.a2bc76fe157a.svg"
+  },
+  {
+   "id": 7,
+   "name": "Gastrocnemius",
+   "name_en": "Calves",
+   "is_front": false,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-7.edbd8c381b0c.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-7.2f836b0cd383.svg"
+  },
+  {
+   "id": 8,
+   "name": "Gluteus maximus",
+   "name_en": "Glutes",
+   "is_front": false,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-8.fbdfb46f3bc0.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-8.605e4e1a0277.svg"
+  },
+  {
+   "id": 12,
+   "name": "Latissimus dorsi",
+   "name_en": "Lats",
+   "is_front": false,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-12.6a5de7a0e373.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-12.974a8c6def63.svg"
+  },
+  {
+   "id": 14,
+   "name": "Obliquus externus abdominis",
+   "name_en": "",
+   "is_front": true,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-14.153978038d0b.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-14.afd582849ae9.svg"
+  },
+  {
+   "id": 10,
+   "name": "Quadriceps femoris",
+   "name_en": "Quads",
+   "is_front": true,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-10.b1445ea1acf6.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-10.55e36d852778.svg"
+  },
+  {
+   "id": 6,
+   "name": "Rectus abdominis",
+   "name_en": "Abs",
+   "is_front": true,
+   "image_url_main": "http://localhost:8000/static/images/muscles/main/muscle-6.592f938fa8c7.svg",
+   "image_url_secondary": "http://localhost:8000/static/images/muscles/secondary/muscle-6.370f77c2860e.svg"
+  }
+ ],
+ "muscles_secondary": [],
+ "equipment": [
+  {
+   "id": 7,
+   "name": "none (bodyweight exercise)"
+  }
+ ],
+ "license": {
+  "id": 2,
+  "full_name": "Creative Commons Attribution Share Alike 4",
+  "short_name": "CC-BY-SA 4",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+ },
+ "license_author": "scrubbed",
+ "images": [],
+ "translations": [
+  {
+   "id": 2067,
+   "uuid": "8cc7b46b-0a20-401a-8042-b68b85ac821d",
+   "name": "Walking",
+   "exercise": 1104,
+   "description": "<p>Walking outdoor or indoor, try keeping a pace of at list 100 steps per minute.</p>\n",
+   "description_source": "Walking outdoor or indoor, try keeping a pace of at list 100 steps per minute.",
+   "created": "2023-08-06T04:17:17.349000-04:00",
+   "language": 2,
+   "aliases": [],
+   "notes": [],
+   "license": 2,
+   "license_title": "",
+   "license_object_url": "",
+   "license_author": "scrubbed",
+   "license_author_url": "scrubbed",
+   "license_derivative_source_url": "",
+   "author_history": []
+  }
+ ],
+ "variation_group": "976afd54-a894-4605-82ba-5ab68b45ebad",
+ "videos": [],
+ "author_history": [],
+ "total_authors_history": []
+}
